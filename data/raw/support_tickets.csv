@@ -1,0 +1,181 @@
+ticket_id,customer_id,ticket_date,ticket_type,priority,status
+T00001,C0001,2026-05-29,Delivery,Low,Closed
+T00002,C0029,2024-09-28,Product Issue,High,Open
+T00003,C0073,2026-06-06,Product Issue,Low,Closed
+T00004,C0054,2025-05-21,Product Issue,High,Open
+T00005,C0085,2024-09-23,Delivery,High,Open
+T00006,C0078,2026-06-22,Account,Low,Open
+T00007,C0009,2026-03-13,Refund,Medium,Closed
+T00008,C0054,2026-05-12,Delivery,High,Closed
+T00009,C0040,2025-11-23,Refund,High,Closed
+T00010,C0031,2025-12-22,Refund,High,Open
+T00011,C0036,2025-06-06,Delivery,High,Closed
+T00012,C0094,2026-05-02,Delivery,High,Open
+T00013,C0079,2026-07-14,Account,High,Open
+T00014,C0059,2024-04-16,Delivery,Medium,Closed
+T00015,C0029,2025-09-30,Delivery,High,Closed
+T00016,C0031,2025-04-19,Payment,Medium,Open
+T00017,C0092,2025-09-25,Delivery,Medium,Closed
+T00018,C0097,2026-06-06,Payment,Low,Open
+T00019,C0020,2026-07-14,Delivery,High,Open
+T00020,C0033,2024-11-07,Payment,Low,Closed
+T00021,C0034,2025-08-31,Payment,High,Closed
+T00022,C0024,2025-12-20,Refund,High,Closed
+T00023,C0033,2025-11-22,Product Issue,High,Closed
+T00024,C0071,2026-03-02,Refund,Low,Open
+T00025,C0041,2026-03-09,Product Issue,Low,Closed
+T00026,C0078,2026-07-06,Refund,Low,Closed
+T00027,C0028,2026-03-01,Delivery,Medium,Closed
+T00028,C0025,2024-04-19,Account,Medium,Open
+T00029,C0010,2024-12-17,Product Issue,Medium,Closed
+T00030,C0092,2025-08-05,Refund,Medium,Closed
+T00031,C0089,2026-06-17,Delivery,High,Closed
+T00032,C0050,2026-07-08,Payment,Low,Closed
+T00033,C0096,2024-11-07,Product Issue,Medium,Open
+T00034,C0076,2025-11-05,Product Issue,Medium,Closed
+T00035,C0027,2025-09-16,Refund,Medium,Open
+T00036,C0029,2026-02-02,Product Issue,Medium,Open
+T00037,C0062,2026-04-23,Payment,Low,Open
+T00038,C0078,2026-07-06,Product Issue,Low,Closed
+T00039,C0074,2024-09-27,Account,Low,Open
+T00040,C0053,2025-02-07,Payment,Medium,Closed
+T00041,C0036,2026-06-27,Delivery,Medium,Open
+T00042,C0007,2024-10-30,Payment,Medium,Closed
+T00043,C0040,2025-09-11,Account,High,Closed
+T00044,C0079,2026-06-12,Refund,High,Closed
+T00045,C0048,2025-05-01,Payment,Medium,Closed
+T00046,C0072,2025-09-09,Payment,High,Closed
+T00047,C0024,2024-08-22,Payment,High,Closed
+T00048,C0078,2026-07-07,Delivery,High,Open
+T00049,C0017,2025-12-02,Product Issue,Medium,Open
+T00050,C0085,2024-03-14,Refund,Low,Closed
+T00051,C0099,2024-01-01,Account,High,Closed
+T00052,C0083,2025-05-05,Delivery,Low,Closed
+T00053,C0017,2024-09-22,Refund,High,Closed
+T00054,C0010,2025-09-05,Payment,Medium,Open
+T00055,C0085,2024-09-08,Delivery,High,Closed
+T00056,C0061,2025-04-15,Product Issue,Medium,Closed
+T00057,C0097,2026-04-10,Product Issue,Low,Open
+T00058,C0059,2024-09-29,Refund,High,Closed
+T00059,C0055,2026-01-27,Product Issue,Medium,Open
+T00060,C0083,2026-03-14,Payment,Low,Closed
+T00061,C0046,2026-07-13,Delivery,High,Closed
+T00062,C0018,2026-04-17,Product Issue,High,Closed
+T00063,C0085,2024-01-14,Account,Low,Closed
+T00064,C0089,2026-06-08,Payment,High,Closed
+T00065,C0054,2025-10-07,Refund,High,Closed
+T00066,C0024,2025-05-25,Product Issue,Low,Closed
+T00067,C0043,2026-07-09,Refund,Low,Closed
+T00068,C0043,2026-07-02,Refund,High,Closed
+T00069,C0091,2026-06-25,Delivery,High,Closed
+T00070,C0053,2025-08-05,Payment,High,Closed
+T00071,C0015,2025-08-30,Account,High,Closed
+T00072,C0081,2025-07-29,Payment,Low,Open
+T00073,C0097,2025-01-26,Refund,Medium,Open
+T00074,C0052,2026-03-21,Refund,Low,Closed
+T00075,C0017,2025-01-05,Refund,Low,Closed
+T00076,C0031,2025-06-24,Delivery,Medium,Open
+T00077,C0003,2026-05-03,Account,Medium,Closed
+T00078,C0091,2026-04-04,Account,Low,Open
+T00079,C0004,2025-10-15,Delivery,Low,Closed
+T00080,C0058,2025-07-27,Product Issue,High,Open
+T00081,C0038,2026-01-02,Product Issue,High,Closed
+T00082,C0082,2025-04-09,Product Issue,High,Closed
+T00083,C0060,2026-05-19,Refund,Medium,Open
+T00084,C0047,2026-01-11,Delivery,Medium,Closed
+T00085,C0008,2024-03-25,Account,Medium,Closed
+T00086,C0015,2025-06-05,Account,High,Open
+T00087,C0030,2026-06-10,Refund,Low,Closed
+T00088,C0077,2025-11-09,Account,Low,Closed
+T00089,C0042,2026-07-06,Account,Low,Closed
+T00090,C0083,2025-03-14,Refund,Low,Closed
+T00091,C0055,2026-05-27,Refund,Medium,Open
+T00092,C0058,2026-03-27,Payment,Low,Closed
+T00093,C0062,2026-04-25,Refund,High,Open
+T00094,C0087,2024-08-08,Payment,Low,Open
+T00095,C0050,2025-07-13,Payment,High,Open
+T00096,C0039,2026-07-19,Delivery,High,Open
+T00097,C0015,2025-05-08,Refund,High,Open
+T00098,C0049,2026-05-04,Refund,Low,Open
+T00099,C0041,2026-04-16,Account,High,Open
+T00100,C0037,2024-09-04,Payment,High,Closed
+T00101,C0075,2025-11-06,Delivery,Low,Closed
+T00102,C0050,2025-04-07,Account,Medium,Open
+T00103,C0075,2024-11-18,Refund,High,Closed
+T00104,C0041,2026-04-03,Account,High,Closed
+T00105,C0028,2025-10-01,Product Issue,High,Open
+T00106,C0077,2026-01-16,Payment,High,Closed
+T00107,C0079,2026-05-19,Product Issue,Low,Open
+T00108,C0004,2026-03-28,Product Issue,Medium,Closed
+T00109,C0056,2026-07-12,Delivery,High,Closed
+T00110,C0036,2025-08-13,Refund,Medium,Closed
+T00111,C0013,2025-04-29,Product Issue,Medium,Closed
+T00112,C0022,2025-08-06,Payment,High,Closed
+T00113,C0036,2025-09-11,Payment,High,Closed
+T00114,C0008,2024-10-29,Payment,Medium,Closed
+T00115,C0027,2026-02-10,Payment,High,Open
+T00116,C0011,2026-06-11,Delivery,Medium,Closed
+T00117,C0011,2026-03-27,Product Issue,Low,Closed
+T00118,C0049,2025-10-12,Product Issue,Low,Closed
+T00119,C0034,2026-07-08,Delivery,Low,Closed
+T00120,C0027,2026-07-19,Product Issue,High,Closed
+T00121,C0015,2026-02-26,Refund,Low,Closed
+T00122,C0011,2026-06-10,Account,High,Closed
+T00123,C0043,2026-07-09,Refund,Low,Closed
+T00124,C0019,2026-06-10,Account,Medium,Closed
+T00125,C0067,2025-09-11,Payment,Medium,Closed
+T00126,C0053,2026-05-18,Delivery,Medium,Open
+T00127,C0022,2024-11-01,Product Issue,Low,Closed
+T00128,C0047,2026-04-23,Account,Medium,Closed
+T00129,C0045,2025-11-15,Delivery,Medium,Closed
+T00130,C0004,2025-10-31,Account,High,Open
+T00131,C0074,2023-12-14,Product Issue,Medium,Open
+T00132,C0064,2025-01-20,Delivery,Low,Closed
+T00133,C0057,2026-07-09,Refund,Medium,Open
+T00134,C0014,2024-09-29,Payment,Medium,Closed
+T00135,C0086,2026-07-02,Delivery,Medium,Closed
+T00136,C0036,2025-08-12,Account,High,Closed
+T00137,C0031,2025-07-17,Payment,High,Closed
+T00138,C0027,2026-07-08,Delivery,Medium,Open
+T00139,C0088,2024-10-27,Product Issue,High,Closed
+T00140,C0026,2026-07-20,Account,High,Open
+T00141,C0053,2026-06-25,Delivery,Low,Closed
+T00142,C0079,2025-05-11,Product Issue,Medium,Closed
+T00143,C0008,2024-10-19,Account,Medium,Closed
+T00144,C0072,2024-06-06,Refund,High,Open
+T00145,C0074,2024-07-13,Product Issue,High,Closed
+T00146,C0068,2026-05-11,Delivery,Low,Closed
+T00147,C0027,2025-05-10,Payment,Medium,Open
+T00148,C0042,2026-06-12,Product Issue,Low,Open
+T00149,C0089,2025-12-03,Account,Low,Closed
+T00150,C0099,2025-11-25,Account,Medium,Closed
+T00151,C0058,2026-02-01,Product Issue,High,Open
+T00152,C0009,2026-04-07,Payment,High,Closed
+T00153,C0039,2026-07-16,Account,High,Open
+T00154,C0098,2026-04-21,Product Issue,High,Open
+T00155,C0037,2025-09-06,Payment,Medium,Closed
+T00156,C0019,2026-01-14,Payment,Medium,Open
+T00157,C0085,2025-08-03,Delivery,Medium,Open
+T00158,C0057,2026-06-11,Payment,High,Open
+T00159,C0100,2024-06-17,Delivery,High,Closed
+T00160,C0038,2026-03-28,Payment,High,Open
+T00161,C0081,2026-05-28,Account,Low,Open
+T00162,C0006,2024-10-31,Delivery,High,Closed
+T00163,C0076,2026-05-17,Refund,High,Open
+T00164,C0059,2024-11-28,Account,Medium,Closed
+T00165,C0082,2025-11-06,Refund,Low,Open
+T00166,C0002,2024-09-09,Delivery,Low,Closed
+T00167,C0037,2026-06-07,Product Issue,Medium,Closed
+T00168,C0030,2025-05-05,Refund,Medium,Open
+T00169,C0070,2026-04-26,Refund,Medium,Open
+T00170,C0005,2025-02-02,Account,Medium,Open
+T00171,C0088,2023-11-20,Delivery,High,Closed
+T00172,C0096,2025-06-11,Account,Low,Open
+T00173,C0043,2026-07-03,Payment,High,Closed
+T00174,C0086,2026-05-20,Account,Medium,Closed
+T00175,C0076,2025-11-17,Refund,Medium,Open
+T00176,C0067,2026-04-27,Payment,High,Closed
+T00177,C0020,2026-05-17,Payment,High,Closed
+T00178,C0071,2026-03-12,Refund,Low,Closed
+T00179,C0017,2026-04-12,Account,Medium,Closed
+T00180,C0068,2025-05-29,Payment,Medium,Open
